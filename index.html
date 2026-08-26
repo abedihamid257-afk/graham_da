@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>دستورات گراهام | Graham Bot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="grid"></div>
+</div>
+
+<header class="navbar">
+
+    <a href="#" class="logo">
+        <div class="logo-icon">G</div>
+
+        <div class="logo-text">
+            <strong>گراهام</strong>
+            <span>GRAHAM BOT</span>
+        </div>
+    </a>
+
+    <nav>
+        <a href="#commands">دستورات</a>
+        <a href="#about">درباره گراهام</a>
+        <a href="#contact">ارتباط</a>
+    </nav>
+
+    <a
+        href="https://rubika.ir/grahambot"
+        target="_blank"
+        class="nav-button"
+    >
+        ورود به بات
+    </a>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="status">
+            <span></span>
+            مرجع رسمی دستورات گراهام
+        </div>
+
+        <h1>
+            دستورات
+            <strong>گراهام</strong>
+        </h1>
+
+        <p>
+            مرجع کامل دستورات بات گراهام در روبیکا؛
+            از دستورات پایه و مدیریتی تا بازی، سرگرمی
+            و ابزارهای کاربردی.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#commands" class="button primary">
+                مشاهده دستورات
+                <span>←</span>
+            </a>
+
+            <a
+                href="https://rubika.ir/grahambot"
+                target="_blank"
+                class="button secondary"
+            >
+                🤖 گراهام در روبیکا
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <strong id="commandCount">0</strong>
+                <span>دستور</span>
+            </div>
+
+            <div>
+                <strong>۴</strong>
+                <span>دسته</span>
+            </div>
+
+            <div>
+                <strong>∞</strong>
+                <span>قابل توسعه</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="bot-preview">
+
+        <div class="glow"></div>
+
+        <div class="bot-window">
+
+            <div class="window-bar">
+
+                <div class="window-dots">
+                    <i></i>
+                    <i></i>
+                    <i></i>
+                </div>
+
+                <span>Graham Commands</span>
+
+            </div>
+
+            <div class="chat">
+
+                <div class="message user">
+                    <small>شما</small>
+                    تاس
+                </div>
+
+                <div class="message bot">
+                    <small>🤖 گراهام</small>
+                    🎲 نتیجه تاس:
+                    <b>۶</b>
+                </div>
+
+                <div class="message user">
+                    <small>شما</small>
+                    آمار گروه
+                </div>
+
+                <div class="message bot">
+                    <small>🤖 گراهام</small>
+                    📊 آمار گروه آماده است.
+                </div>
+
+                <div class="message user">
+                    <small>شما</small>
+                    گراهام سلام
+                </div>
+
+                <div class="message bot">
+                    <small>🤖 گراهام</small>
+                    سلام 👋
+                    من گراهامم!
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COMMANDS -->
+
+<section class="commands-section" id="commands">
+
+    <div class="section-title">
+
+        <span>COMMAND CENTER</span>
+
+        <h2>دستورات گراهام</h2>
+
+        <p>
+            دستور موردنظرت رو جستجو کن و سریع پیداش کن.
+        </p>
+
+    </div>
+
+
+    <div class="search-box">
+
+        <span>🔍</span>
+
+        <input
+            id="searchInput"
+            type="search"
+            placeholder="جستجوی دستور..."
+        >
+
+    </div>
+
+
+    <!-- BASIC -->
+
+    <div class="command-section">
+
+        <div class="section-heading">
+
+            <div class="section-icon">⚙️</div>
+
+            <div>
+                <h3>دستورات پایه</h3>
+                <p>دستورات اصلی و مدیریتی گراهام</p>
+            </div>
+
+        </div>
+
+        <div
+            class="command-list"
+            id="basicCommands"
+        ></div>
+
+    </div>
+
+
+    <!-- FUN -->
+
+    <div class="command-section">
+
+        <div class="section-heading">
+
+            <div class="section-icon">🎮</div>
+
+            <div>
+                <h3>دستورات سرگرمی</h3>
+                <p>بازی‌ها و سرگرمی‌های گراهام</p>
+            </div>
+
+        </div>
+
+        <div
+            class="command-list"
+            id="funCommands"
+        ></div>
+
+    </div>
+
+
+    <!-- USEFUL -->
+
+    <div class="command-section">
+
+        <div class="section-heading">
+
+            <div class="section-icon">🛠️</div>
+
+            <div>
+                <h3>دستورات کاربردی</h3>
+                <p>ابزارها و امکانات کاربردی</p>
+            </div>
+
+        </div>
+
+        <div
+            class="command-list"
+            id="usefulCommands"
+        ></div>
+
+    </div>
+
+
+    <!-- OTHER -->
+
+    <div class="command-section">
+
+        <div class="section-heading">
+
+            <div class="section-icon">✨</div>
+
+            <div>
+                <h3>سایر دستورات</h3>
+                <p>دستورات متفرقه و قابلیت‌های آینده</p>
+            </div>
+
+        </div>
+
+        <div
+            class="command-list"
+            id="otherCommands"
+        ></div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <div class="about-content">
+
+        <span>ABOUT GRAHAM</span>
+
+        <h2>
+            یک بات،
+            <strong>کلی قابلیت.</strong>
+        </h2>
+
+        <p>
+            گراهام یک بات کاربردی برای گروه‌های روبیکاست
+            که امکانات مختلفی مثل مدیریت، سرگرمی،
+            بازی و ابزارهای کاربردی را در اختیار کاربران قرار می‌دهد.
+        </p>
+
+    </div>
+
+
+    <div class="about-cards">
+
+        <div>
+            <b>⚡</b>
+            <strong>سریع</strong>
+            <span>پاسخ سریع به دستورات</span>
+        </div>
+
+        <div>
+            <b>🎮</b>
+            <strong>سرگرم‌کننده</strong>
+            <span>بازی و سرگرمی برای گروه</span>
+        </div>
+
+        <div>
+            <b>🛠️</b>
+            <strong>کاربردی</strong>
+            <span>ابزارهای مختلف روزمره</span>
+        </div>
+
+        <div>
+            <b>🚀</b>
+            <strong>در حال توسعه</strong>
+            <span>قابلیت‌های جدید در راه‌اند</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="section-title">
+
+        <span>CONTACT</span>
+
+        <h2>ارتباط با گراهام</h2>
+
+        <p>
+            برای استفاده از بات یا ارتباط با مدیریت.
+        </p>
+
+    </div>
+
+
+    <div class="contact-list">
+
+        <a
+            href="https://rubika.ir/grahambot"
+            target="_blank"
+            class="contact-card"
+        >
+
+            <div class="contact-icon">🤖</div>
+
+            <div>
+                <small>آیدی بات</small>
+                <strong>@grahambot</strong>
+            </div>
+
+            <span>←</span>
+
+        </a>
+
+
+        <a
+            href="https://rubika.ir/admin10blue"
+            target="_blank"
+            class="contact-card"
+        >
+
+            <div class="contact-icon">👨‍💻</div>
+
+            <div>
+                <small>مدیریت و پشتیبانی</small>
+                <strong>@admin10blue</strong>
+            </div>
+
+            <span>←</span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div>
+        <strong>گراهام</strong>
+        <span>© 2026 Graham Bot</span>
+    </div>
+
+    <div>
+        ساخته‌شده با ❤️ برای گراهام
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
